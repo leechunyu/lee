@@ -1,0 +1,102 @@
+<resources>
+    <string name="app_name">收银管理系统</string>
+
+    <string name="app_title">demo</string>
+
+    <string-array name="language_options">
+        <item>English</item>
+        <item>简体中文</item>
+        <item>العربية</item>
+    </string-array>
+    <string-array name="de_shop">
+        <item>Store 1</item>
+        <item>Store 2</item>
+        <item>Store 3</item>
+    </string-array>
+
+    <string name="loading">Loading…</string>
+    <string name="dialog_data" translatable="false">Loading…</string>
+
+    <string name="language_changed">Language changed</string>
+    <string name="phone_hint">Phone Number</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="phone_required">Please enter phone number</string>
+    <string name="password_required">Please enter password</string>
+    <string name="login_success">Login successful!</string>
+    <string name="login_failed">Invalid phone number or password</string>
+
+    <string name="home_tab">Home</string>
+    <string name="apps_tab">Apps</string>
+    <string name="account_tab">My</string>
+
+    <string name="home_title">Home</string>
+    <string name="rfid_title">RFID Self-Service Center</string>
+    <string name="gn_rk">Function Entry</string>
+    <string name="zu_shyin">Self Checkout</string>
+    <string name="zu_tuihuo">Return</string>
+    <string name="zu_bjjl">Alarm Records</string>
+    <string name="go_back">Back</string>
+    <string name="rfid_welc">Welcome to RFID Self Checkout</string>
+    <string name="rfid_welc_tips">Place items in the scanning area for automatic recognition</string>
+    <string name="shop_scan">Product Scanning Area</string>
+    <string name="goods_name">Product Name</string>
+    <string name="goods_im">Product Image</string>
+    <string name="goods_num">Quantity</string>
+    <string name="goods_price">Amount</string>
+    <string name="total_tips">Total:</string>
+    <string name="cancel_t">Cancel</string>
+    <string name="jiesuan_t">Checkout</string>
+    <string name="tips_shop_happly">Thank you for your purchase. Have a nice day!</string>
+    <string name="sure">Confirm</string>
+    <string name="pay_su">Payment Successful</string>
+    <string name="goods_empty_tips">No items. Please go shopping!</string>
+    <string name="shop_na">Store:</string>
+    <string name="tips_shop_out">Your return is complete. Refund will be processed shortly.</string>
+    <string name="goods_out_tips">Return Completed</string>
+    <string name="rfid_welc_tui">Welcome to RFID Self Return</string>
+    <string name="rfid_welc_out_tips">Place items to be returned in the scanning area. System will automatically recognize and calculate refund amount</string>
+    <string name="goods_out_goods">Return</string>
+    <string name="rfid_bj_tui">RFID Anti-theft Alarm Records</string>
+    <string name="rfid_welc_bj_tips">Real-time recording of suspected unpaid item information and alarm time</string>
+    <string name="goods_bj_time">Alarm Time</string>
+    <string name="welcome_message">Welcome to Smart Campus Merchant System</string>
+    <string name="student_management">Student Management</string>
+    <string name="route_planning">Route Planning</string>
+    <string name="attendance_tracking">Attendance Tracking</string>
+    <string name="notifications">Notifications</string>
+    <string name="settings">Settings</string>
+    <string name="logout">Logout</string>
+    <string name="language_setting">Language Settings</string>
+
+    <!-- Forgot Password page strings -->
+    <string name="forgot_password_title">Reset Password</string>
+    <string name="forgot_password_description">Enter your phone number to receive verification code</string>
+    <string name="verification_code_hint">Verification Code</string>
+    <string name="send_code">Send</string>
+    <string name="new_password_hint">New Password</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="reset_password_button">Reset Password</string>
+    <string name="back_to_login">Back to Login</string>
+    <string name="code_sent">Verification code sent</string>
+    <string name="resend_code">Resend (%d)</string>
+    <string name="code_required">Please enter verification code</string>
+    <string name="new_password_required">Please enter new password</string>
+    <string name="confirm_password_required">Please confirm password</string>
+    <string name="password_not_match">Passwords do not match</string>
+    <string name="password_reset_success">Password reset successfully</string>
+    <string name="invalid_verification_code">Invalid verification code</string>
+
+    <string name="year_revenue">Annual Revenue</string>
+    <string name="inport_hint">Please enter port number</string>
+    <string name="inport_ip_hint">Please enter IP</string>
+    <string name="ip_set">IP Settings</string>
+    <string name="ip_save">Save</string>
+    <string name="se_out">Countdown Exit:</string>
+    <string name="set_ip_port">Please set IP and port first</string>
+    <string name="is_latest_version">Is latest version!</string>
+    <string name="inport_hint_t">请输入端口号/Token</string>
+
+
+</resources>

@@ -1,0 +1,137 @@
+plugins {
+    alias(libs.plugins.androidLibrary)
+    id 'maven-publish'
+    // 移除这行，使用根项目定义的Kotlin版本
+}
+
+android {
+    namespace 'top.allone.app.rfid_demo'
+    compileSdk 34
+
+    defaultConfig {
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    packagingOptions {
+        exclude 'META-INF/INDEX.LIST'
+        exclude 'META-INF/DEPENDENCIES'
+        // Hutool 可能需要的一些排除项
+        exclude 'META-INF/versions/9/module-info.class'
+        // 解决 Netty 冲突文件问题
+        pickFirst 'META-INF/io.netty.versions.properties'
+        // 添加更多Netty相关文件的处理
+        pickFirst 'META-INF/native-image/io.netty/codec-http2/reflect-config.json'
+        pickFirst 'META-INF/native-image/io.netty/transport/reflection-config.json'
+        pickFirst 'META-INF/native-image/io.netty/transport/native-image.properties'
+        pickFirst 'META-INF/native-image/io.netty/codec-http2/resource-config.json'
+        pickFirst 'META-INF/native-image/io.netty/handler/resource-config.json'
+        pickFirst 'META-INF/native-image/io.netty/buffer/resource-config.json'
+        pickFirst 'META-INF/native-image/io.netty/codec-http/resource-config.json'
+        pickFirst 'META-INF/native-image/io.netty/transport/resource-config.json'
+        pickFirst 'META-INF/native-image/io.netty/common/resource-config.json'
+        pickFirst 'META-INF/native-image/io.netty/handler/reflection-config.json'
+        pickFirst 'META-INF/native-image/io.netty/codec-http/reflection-config.json'
+        pickFirst 'META-INF/native-image/io.netty/codec-socks/reflection-config.json'
+        pickFirst 'META-INF/native-image/io.netty/codec/reflection-config.json'
+        pickFirst 'META-INF/native-image/io.netty/transport-udt/reflection-config.json'
+        pickFirst 'META-INF/native-image/io.netty/transport-sctp/reflection-config.json'
+        pickFirst 'META-INF/native-image/io.netty/transport/reflection-config.json'
+        pickFirst 'META-INF/native-image/io.netty/handler/jni-config.json'
+        pickFirst 'META-INF/native-image/io.netty/handler/proxy-config.json'
+        pickFirst 'META-INF/native-image/io.netty/transport/jni-config.json'
+        pickFirst 'META-INF/native-image/io.netty/transport/proxy-config.json'
+    }
+
+    buildFeatures {
+        buildConfig true
+        viewBinding true
+    }
+}
+
+dependencies {
+
+    implementation fileTree(dir: 'libs', include: ['*.jar', '*.aar'])
+    implementation libs.appcompat
+    implementation libs.material
+    testImplementation libs.junit
+    androidTestImplementation libs.ext.junit
+    androidTestImplementation libs.espresso.core
+
+    implementation project(path: ':mylibrary')
+
+//黄油刀
+    implementation 'com.jakewharton:butterknife:10.2.3'
+    annotationProcessor 'com.jakewharton:butterknife-compiler:10.2.3'
+
+    implementation 'io.netty:netty-all:4.1.77.Final'
+
+    // 添加Kotlin标准库依赖
+    implementation "org.jetbrains.kotlin:kotlin-stdlib:1.9.0"
+    implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.0"
+}
+
+// 配置Maven发布
+afterEvaluate {
+    publishing {
+        publications {
+            release(MavenPublication) {
+                from components.release
+                groupId = 'com.github.leechunyu'  // 替换为你的GitHub用户名
+                artifactId = 'rfid-demo'  // 库的artifactId
+                version = '1.0.0'  // 版本号
+                
+                pom {
+                    name = 'RFID Demo Library'
+                    description = 'A library for RFID functionality'
+                    url = 'https://github.com/leechunyu/lee'
+                    
+                    licenses {
+                        license {
+                            name = 'The Apache License, Version 2.0'
+                            url = 'http://www.apache.org/licenses/LICENSE-2.0.txt'
+                        }
+                    }
+                    developers {
+                        developer {
+                            id = 'leechunyu'
+                            name = 'Lee'
+                            email = 'leechunyu@example.com'
+                        }
+                    }
+                    scm {
+                        connection = 'scm:git:github.com/leechunyu/lee.git'
+                        developerConnection = 'scm:git:ssh://github.com/leechunyu/lee.git'
+                        url = 'https://github.com/leechunyu/lee/tree/main'
+                    }
+                }
+            }
+        }
+        
+        repositories {
+            maven {
+                name = "GitHubPackages"
+                url = uri("https://maven.pkg.github.com/leechunyu/lee")
+                credentials {
+                    username = project.findProperty("gpr.user") ?: System.getenv("GITHUB_USERNAME")
+                    password = project.findProperty("gpr.key") ?: System.getenv("GITHUB_TOKEN")
+                }
+            }
+        }
+    }
+}

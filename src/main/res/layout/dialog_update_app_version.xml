@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/transparent"
+    android:orientation="vertical"
+    android:paddingLeft="30dp"
+    android:paddingRight="30dp">
+
+    <RelativeLayout
+        android:visibility="gone"
+        android:background="@color/black"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!--        <ImageView-->
+        <!--            android:layout_marginTop="51dp"-->
+        <!--            android:layout_marginLeft="16dp"-->
+        <!--            android:layout_width="wrap_content"-->
+        <!--            android:layout_height="wrap_content"-->
+        <!--            android:src="@mipmap/appup_top_tv"-->
+        <!--            />-->
+
+        <TextView
+            android:id="@+id/tv_appup_code1"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="119dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2.0.1"
+            android:textColor="#ffffffff"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </RelativeLayout>
+
+    <LinearLayout
+        android:id="@+id/ll_up"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:visibility="visible"
+        android:padding="16dp"
+        android:background="@drawable/bg_8_radius_whit">
+
+        <TextView
+            android:id="@+id/tv_appup_code2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="新版本升级V2.0.1"
+            android:gravity="center"
+            android:textColor="@color/text_title"
+            android:textStyle="bold"
+            android:textSize="18sp" />
+
+        <TextView
+            android:layout_marginTop="8dp"
+            android:layout_marginRight="16dp"
+            android:id="@+id/tv_content"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="start"
+            android:textColor="#FF333333"
+            android:textSize="14dp" />
+
+
+        <LinearLayout
+            android:layout_marginTop="15dp"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_gravity="center_horizontal"
+                android:id="@+id/tv_update"
+                android:layout_width="200dp"
+                android:layout_height="40dp"
+                android:background="@drawable/bg_blue"
+                android:gravity="center"
+                android:text="立即升级"
+                android:textColor="#ffffff"
+                android:textStyle="bold"
+                android:textSize="16dp" />
+
+            <TextView
+                android:layout_marginTop="16dp"
+                android:id="@+id/tv_cancel"
+                android:layout_width="match_parent"
+                android:text="暂不升级"
+                android:layout_height="40dp"
+                android:textColor="@color/tv_text_nom_min"
+                android:gravity="center"
+                android:layout_gravity="center"
+                android:textSize="16dp" />
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:visibility="gone"
+        android:id="@+id/ll_up2"
+        android:paddingTop="50dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@drawable/bg_8_radius_bottom_whit">
+
+        <top.allone.app.rfid_demo.ui.customview.SeekBarCustom
+            android:id="@+id/seekbar_up"
+            android:layout_marginLeft="25dp"
+            android:layout_marginRight="25dp"
+            android:layout_width="match_parent"
+            android:layout_height="15dp"
+            android:paddingStart="0dp"
+            android:paddingEnd="0dp"
+            android:progress="0"
+            android:progressDrawable="@drawable/up_progress"
+            android:splitTrack="false"
+            android:visibility="visible"
+            android:thumb="@color/transparent" />
+
+        <TextView
+            android:id="@+id/tv_up_ttttt"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="5dp"
+            android:layout_marginLeft="25dp"
+            android:layout_marginRight="25dp"
+            android:text="新版本更新中，请稍等..."
+            android:textSize="13dp"
+            android:textColor="#FF333333"
+            android:layout_marginBottom="20dp" />
+
+
+        <LinearLayout
+            android:id="@+id/ll_up_tttttt"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="45dp">
+
+            <TextView
+                android:id="@+id/tv_up_cancel"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="match_parent"
+                android:text="取消"
+                android:textColor="#ff999999"
+                android:gravity="center"
+                android:textSize="15sp" />
+
+            <View
+                android:layout_width="0.5dp"
+                android:layout_height="match_parent"
+                android:background="#FFEEEEEE" />
+
+            <TextView
+                android:id="@+id/tv_up_ok"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="继续下载"
+                android:textColor="#FF007AFD"
+                android:textSize="14dp" />
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    
+    <!-- School Bus Body -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M4,8 L20,8 L20,16 L4,16 Z" />
+    
+    <!-- Bus Front -->
+    <path
+        android:fillColor="#FFA500"
+        android:pathData="M2,10 L4,10 L4,14 L2,14 Z" />
+    
+    <!-- Bus Windows -->
+    <path
+        android:fillColor="#87CEEB"
+        android:pathData="M6,10 L10,10 L10,12 L6,12 Z" />
+    <path
+        android:fillColor="#87CEEB"
+        android:pathData="M14,10 L18,10 L18,12 L14,12 Z" />
+    
+    <!-- Bus Wheels -->
+    <path
+        android:fillColor="#2F2F2F"
+        android:pathData="M7,15.5 A1.5,1.5 0 1,1 7,18.5 A1.5,1.5 0 1,1 7,15.5 Z" />
+    <path
+        android:fillColor="#2F2F2F"
+        android:pathData="M17,15.5 A1.5,1.5 0 1,1 17,18.5 A1.5,1.5 0 1,1 17,15.5 Z" />
+    
+    <!-- School Text -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M8,13.5 L16,13.5"
+        android:strokeWidth="0.5" />
+        
+</vector>

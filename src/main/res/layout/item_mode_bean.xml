@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="10dp"
+    android:layout_marginStart="10dp"
+    android:background="@drawable/bg_12_radius_stroke_white"
+    android:layout_width="120dp"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:textSize="18sp"
+        android:textColor="@color/black"
+        android:text="前门"
+        android:gravity="center"
+        android:id="@+id/tv_mode_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:textSize="12sp"
+        android:textColor="@color/black"
+        android:text="(端口1,端口2）"
+        android:gravity="center"
+        android:id="@+id/tvMark"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+</LinearLayout>

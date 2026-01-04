@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+    <network-security-config >
+        <domain-config cleartextTrafficPermitted="true">
+            <domain includeSubdomains="true">>teststxb.hikborei.net</domain>
+        </domain-config>
+    <!-- 可以添加 base-config 作为默认配置 -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+    </network-security-config>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">收银管理系统</string>
+    <string name="app_title">تاجر المدرسة الذكية</string>
+    <string name="phone_hint">رقم الهاتف</string>
+    <string name="password_hint">كلمة المرور</string>
+    <string name="login_button">تسجيل الدخول</string>
+    <string name="forgot_password">نسيت كلمة المرور؟</string>
+    <string name="phone_required">يرجى إدخال رقم الهاتف</string>
+    <string name="password_required">يرجى إدخال كلمة المرور</string>
+    <string name="login_success">تم تسجيل الدخول بنجاح!</string>
+    <string name="login_failed">رقم الهاتف أو كلمة المرور غير صحيحة</string>
+
+    <!-- Language options -->
+    <string-array name="language_options">
+        <item>English</item>
+        <item>简体中文</item>
+        <item>العربية</item>
+    </string-array>
+
+    <string-array name="de_shop">
+        <item>متجر 1</item>
+        <item>متجر 2</item>
+        <item>متجر 3</item>
+    </string-array>
+
+    <!-- Home page strings -->
+    <string name="home_title">الصفحة الرئيسية</string>
+    <string name="language_changed">تم تغيير اللغة</string>
+
+    <!-- Forgot Password page strings -->
+
+
+    <!-- Home page new strings -->
+
+    <string name="account_tab">حسابي</string>
+
+    <!-- Swiping Card page strings -->
+
+
+    <string name="rfid_title">مركز الخدمة الذاتية RFID</string>
+    <string name="gn_rk">مدخل الوظائف</string>
+    <string name="zu_shyin">الدفع الذاتي</string>
+    <string name="zu_tuihuo">إرجاع</string>
+    <string name="zu_bjjl">سجلات الإنذار</string>
+    <string name="go_back">عودة</string>
+    <string name="rfid_welc">مرحباً بك في الدفع الذاتي RFID</string>
+    <string name="rfid_welc_tips">ضع المنتجات في منطقة المسح لتحديدها تلقائياً</string>
+    <string name="shop_scan">منطقة مسح المنتجات</string>
+    <string name="goods_name">اسم المنتج</string>
+    <string name="goods_im">صورة المنتج</string>
+    <string name="goods_num">الكمية</string>
+    <string name="goods_price">المبلغ</string>
+    <string name="total_tips">الإجمالي:</string>
+    <string name="cancel_t">إلغاء</string>
+    <string name="jiesuan_t">الدفع</string>
+    <string name="tips_shop_happly">شكراً لشرائك، نتمنى لك تسوقاً سعيداً!</string>
+    <string name="sure">تأكيد</string>
+    <string name="pay_su">تم الدفع بنجاح</string>
+    <string name="goods_empty_tips">المنتجات فارغة، يرجى شراء المنتجات!</string>
+    <string name="shop_na">المتجر:</string>
+    <string name="tips_shop_out">تم إكمال إرجاعك، سيتم رد الأموال قريباً بنفس الطريقة!</string>
+    <string name="goods_out_tips">تم الإرجاع</string>
+    <string name="rfid_welc_tui">مرحباً بك في إرجاع RFID الذاتي</string>
+    <string name="rfid_welc_out_tips">ضع المنتجات المراد إرجاعها في منطقة التعرف، سيقوم النظام تلقائياً بتحديدها وحساب مبلغ الاسترداد</string>
+    <string name="goods_out_goods">إرجاع</string>
+    <string name="rfid_bj_tui">سجلات إنذار سرقة RFID</string>
+    <string name="rfid_welc_bj_tips">تسجيل فوري لمعلومات المنتجات المشتبه بها وغير المدفوعة وأوقات الإنذار</string>
+    <string name="goods_bj_time">وقت الإنذار</string>
+    <string name="inport_hint">يرجى إدخال رقم المنفذ</string>
+    <string name="inport_ip_hint">يرجى إدخال IP</string>
+    <string name="ip_set">إعدادات IP</string>
+    <string name="ip_save">حفظ</string>
+    <string name="se_out">الخروج بعد العد التنازلي:</string>
+    <string name="set_ip_port">يرجى تعيين IP والمنفذ أولاً</string>
+    <string name="inport_hint_t">请输入端口号/Token</string>
+
+
+</resources>
